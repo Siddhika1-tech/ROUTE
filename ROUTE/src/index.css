@@ -1,0 +1,16 @@
+.nav ul li{
+    color:antiquewhite;
+    text-transform: none;
+    font-size: 1.2em;
+    font-weight:normal;
+    padding:0 30px;
+    border-radius:3px ;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.nav ul{
+    display:flex;
+    align-items: flex-end;
+    margin-left: auto;
+}
